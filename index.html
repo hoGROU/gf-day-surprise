@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#2a0d1c" />
+<title>❤️ For You ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&family=Parisienne&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ AMBIENT BACKGROUND LAYERS ============ -->
+  <div class="bg-gradient"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="bg-glow glow-3"></div>
+  <div class="vignette"></div>
+  <canvas id="particles"></canvas>
+  <div id="petalLayer" class="fx-layer"></div>
+  <div id="heartLayer" class="fx-layer"></div>
+  <div id="butterflyLayer" class="fx-layer"></div>
+
+  <!-- ============ MUSIC BUTTON ============ -->
+  <button id="musicBtn" class="music-btn" aria-label="Play music" hidden>
+    <span class="music-icon">♪</span>
+    <span class="music-rings"></span>
+  </button>
+
+  <!-- ============ SCREEN 1 : ENVELOPE ============ -->
+  <section id="screenIntro" class="screen intro">
+    <div class="intro-inner">
+      <p class="pre-title">a letter written just for you</p>
+
+      <div class="envelope-stage">
+        <div class="env-halo"></div>
+
+        <!-- roses decorating envelope -->
+        <div class="rose rose-a">🌹</div>
+        <div class="rose rose-b">🌹</div>
+        <div class="rose rose-c">🌸</div>
+        <div class="rose rose-d">🌷</div>
+        <div class="petal-deco p1">🌸</div>
+        <div class="petal-deco p2">🌺</div>
+
+        <div class="envelope" id="envelope">
+          <div class="env-back"></div>
+
+          <!-- the letter that slides out -->
+          <div class="env-letter" id="envLetter">
+            <div class="env-letter-inner">
+              <span class="mini-script">I love you</span>
+              <span class="mini-heart">❤</span>
+            </div>
+          </div>
+
+          <div class="env-front">
+            <div class="env-text">
+              <div class="env-line-1">❤️ From Dawa, Your Love ❤️</div>
+              <div class="env-divider"><span></span>❦<span></span></div>
+              <div class="env-line-2">“For the most beautiful girl<br>in my world.”</div>
+            </div>
+          </div>
+
+          <div class="env-flap" id="envFlap"></div>
+
+          <div class="wax-seal" id="waxSeal">
+            <span class="seal-letter">D</span>
+            <span class="seal-shine"></span>
+          </div>
+        </div>
+      </div>
+
+      <button class="open-btn" id="openBtn">
+        <span class="btn-shine"></span>
+        <span class="btn-label">💌 Click to Open</span>
+      </button>
+
+      <p class="hint">tap the envelope of my heart</p>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 2 : THE LETTER ============ -->
+  <main id="screenLetter" class="screen letter-screen">
+
+    <div class="clock-card reveal">
+      <div class="clock-time" id="clock">00:00:00</div>
+      <div class="clock-date" id="clockDate"></div>
+      <div class="clock-note">Every second with you is precious ❤️</div>
+    </div>
+
+    <article class="letter-paper reveal">
+      <span class="corner c-tl">❁</span>
+      <span class="corner c-tr">❁</span>
+      <span class="corner c-bl">❁</span>
+      <span class="corner c-br">❁</span>
+      <div class="paper-glow"></div>
+
+      <header class="letter-head">
+        <div class="head-flowers">🌹 ❀ 🌹</div>
+        <h1 class="title sparkle-host">Happy Girlfriend's Day <span class="beat">❤️</span></h1>
+        <div class="rule"><span></span>❦<span></span></div>
+      </header>
+
+      <div class="letter-body">
+        <p class="salutation">My Dearest Love,</p>
+        <p>Happy Girlfriend's Day, my beautiful princess. ❤️</p>
+        <p>I just want to say thank you.</p>
+        <p>Thank you for coming into my life and making it brighter every single day.</p>
+        <p>Thank you for loving me, supporting me, believing in me, and standing beside me through everything.</p>
+        <p class="highlight sparkle-host">Your smile makes my bad days disappear, your laughter brings happiness to my heart, and every moment we spend together becomes one of my favorite memories.</p>
+        <p>Meeting you is one of the greatest blessings of my life.</p>
+        <p>I know I may not always be perfect, but I promise that I will always try my best to make you smile, protect your heart, and love you with everything I have.</p>
+        <p>Thank you for being patient with me, for understanding me, and for choosing me every single day.</p>
+        <p>No matter what happens, I will always treasure every memory we create together.</p>
+        <p>I hope this is only the beginning of many beautiful chapters in our story.</p>
+        <p>Happy Girlfriend's Day, my love.</p>
+        <p class="highlight sparkle-host">I love you more than words can ever express.</p>
+        <p class="sign-off">Forever Yours,</p>
+        <p class="signature">❤️ Dawa ❤️</p>
+      </div>
+    </article>
+
+    <div class="rose-row reveal">
+      <span>🌹</span><span>🌷</span><span>🌸</span><span>🌷</span><span>🌹</span>
+    </div>
+
+    <button class="surprise-btn reveal" id="surpriseBtn">
+      <span class="btn-shine"></span>
+      <span class="btn-label">🌹 One Last Surprise 🌹</span>
+    </button>
+
+    <footer class="foot reveal">made with love, only for you ❤️</footer>
+  </main>
+
+  <!-- ============ SCREEN 3 : FINAL SURPRISE ============ -->
+  <section id="finale" class="finale">
+    <div id="finaleFx" class="fx-layer"></div>
+
+    <div class="big-heart-wrap">
+      <div class="big-heart"></div>
+      <div class="big-heart-glow"></div>
+    </div>
+
+    <div class="finale-card">
+      <p>You are the best thing that has ever happened to me.</p>
+      <p>Thank you for loving me.</p>
+      <p>Thank you for staying with me.</p>
+      <p>Thank you for making my life beautiful.</p>
+      <p>I hope we continue making wonderful memories together.</p>
+      <p class="forever">I love you today,<br>I will love you tomorrow,<br>and I will love you forever.</p>
+      <p class="finale-sign">Happy Girlfriend's Day, My Love. ❤️</p>
+    </div>
+
+    <button class="close-finale" id="closeFinale">back to my letter</button>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
